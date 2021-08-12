@@ -34,6 +34,7 @@ ruby, RoR は4年近く書いてないので的外れなことを書いてたら
 - DB
   - Index 貼るとかしました？
   - Transaction 対応が必要な箇所などありました？
+  - Password は暗号化してますかね
 - サーバー
   - unicorn で動かしてますけどプロセス並列にするんでしたっけ？プロセスとスレッドの違いって分かります？
   - 例えば Rails app の手前に Nginx を配置することが多いんですけど、イメージつきます？（application server と web server の違い）
